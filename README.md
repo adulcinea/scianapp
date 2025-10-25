@@ -1,6 +1,6 @@
 SCIAN App (Streamlit)
 
-Aplicación Streamlit autocontenida para explorar el grafo de la Matriz Insumo‑Producto (MIP) por actividades SCIAN. Esta carpeta incluye los datos Parquet necesarios bajo `scianapp/intermediate_data/` para funcionar sin dependencias externas a BD.
+Aplicación Streamlit autocontenida para explorar el grafo de la Matriz Insumo‑Producto (MIP) por actividades SCIAN. Esta carpeta incluye los datos Parquet necesarios bajo `scianapp/intermediate_data/` para funcionar sin dependencias externas a BD. La app se puede ver en funcionamiento en https://scianapp.dulceai.technology/
 
 Qué permite
 - Seleccionar nivel SCIAN (1–4) y una o varias actividades.
